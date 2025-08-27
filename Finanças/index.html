@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Controle Financeiro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif; 
+            background-image: url(imagem.jpg)
+        }
+        
+        .container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        
+        .titulo {
+            background-color: beige;
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .botao {
+            background-color: #4CAF50;
+            color: #ffffffeb;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        
+        .botao:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="titulo">Controle Financeiro</h1>
+        <button class="botao" onclick="iniciar()">Iniciar</button>
+    </div>
+    
+    <script>
+        function iniciar() {
+            // Aqui você pode colocar o código para redirecionar para outra página ou realizar alguma ação
+            window.location.href = "pagina2.html";
+        }
+    </script>
+</body>
+</html>
